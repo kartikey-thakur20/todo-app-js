@@ -36,5 +36,5 @@ for(list of heroes){
     for(hero of list){
         console.log(hero)
     }
-}
+}your 
 
